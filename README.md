@@ -51,7 +51,15 @@ The saved estimators are evaluation models. Changes to predictors, tuning grids 
 
 ## Licence and data access
 
-Dataset licences and attribution are retained with source metadata. No code licence has been granted in this repository. Raw inputs and saved estimators must be acquired separately before full execution.
+The original project source code (including original code in the notebooks) and accompanying original software documentation are released under the [MIT License](LICENSE). Third-party source material, datasets, dataset metadata, provider materials, research outputs and any other material subject to separate terms are not relicensed by this grant. Preserve applicable attribution, licences and access conditions. Raw inputs and saved estimators must be acquired separately before full execution.
+
+## Roadmap and community contributions
+
+This is an early-stage research project. Contributions that improve reproducibility, tests, documentation, responsible interpretation and usability are welcome.
+
+- [Contribution guide](CONTRIBUTING.md)
+- [Development roadmap](ROADMAP.md)
+- [Open issues](https://github.com/salonbikramthapa/glof-machine-learning-nepal/issues)
 
 ## Project links
 
